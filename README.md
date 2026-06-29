@@ -14,6 +14,7 @@
 | **예외 처리** | 10개 | try-catch, 사용자 정의 예외 |
 | **제네릭** | 10개 | 제네릭 클래스, 메서드, 와일드카드 |
 | **함수형 프로그래밍** | 15개 | Lambda, Stream, 메서드 참조 |
+| **[Spring Boot 3.x / Clean Architecture](09_SPRINGBOOT_CLEAN_ARCHITECTURE.md)** | - | JPA, MapStruct, Clean Architecture |
 
 ## 🚀 실행 방법
 
